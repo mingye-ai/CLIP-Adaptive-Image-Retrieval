@@ -1,0 +1,28 @@
+﻿# Deep Learning
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+transformers==5.27.1
+timm==1.0.32
+
+# Image Processing and Feature Retrieval
+numpy==2.5.5
+Pillow==13.0.0
+lmdb==3.0.0
+
+# Web Application
+streamlit==1.69.0
+
+# API and Environment
+openai==3.76.1
+python-dotenv==1.2.4
+
+# Data Processing
+pandas==3.1.2
+tqdm==4.70.2
+
+# Model Download
+modelscope==1.40.3
+huggingface_hub==2.8.0
+
+# Compatibility
+six==1.17.0

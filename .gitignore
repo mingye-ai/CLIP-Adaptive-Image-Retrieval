@@ -1,0 +1,121 @@
+﻿
+# ==============================
+# Python鐜
+# ==============================
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ==============================
+# API瀵嗛挜鍜屾湰鍦伴厤缃?
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# VS Code閰嶇疆
+# ==============================
+.vscode/
+
+# ==============================
+# 鏁版嵁闆嗗拰鏁版嵁缂撳瓨
+# ==============================
+caltech_data/
+cifar10_cache/
+dataset/
+models/
+modelscope_cache/
+
+# ==============================
+# MUGE鏁版嵁闆?
+# 淇濈暀MUGE涓殑Python瀹為獙浠ｇ爜
+# 蹇界暐鍘熷鍥剧墖銆佹暟鎹簱鍜屾暟鎹枃浠?
+# ==============================
+MUGE/MUGE/
+MUGE/*.zip
+MUGE/**/*.tsv
+MUGE/**/*.jsonl
+MUGE/**/*.img_feat.jsonl
+MUGE/**/*.txt_feat.jsonl
+MUGE/**/*.npy
+MUGE/**/*.npz
+
+# MUGE澶ц妯″疄楠岀粨鏋?
+MUGE/experiments/zero_shot_valid/
+MUGE/experiments/qwen_results/
+
+# ==============================
+# 鐗瑰緛鏁版嵁搴撳拰瀹為獙缁撴灉
+# ==============================
+feature_database/
+experiment_results/
+
+# ==============================
+# 妯″瀷鏉冮噸鏂囦欢
+# ==============================
+*.pt
+*.pth
+*.onnx
+*.task
+*.safetensors
+
+# ==============================
+# 鍏朵粬澶у瀷鏁版嵁鏂囦欢
+# ==============================
+*.npy
+*.npz
+
+# ==============================
+# 涓存椂鏂囦欢
+# ==============================
+*.log
+.DS_Store
+Thumbs.db
+# LMDB鏁版嵁搴撴枃浠?
+*.mdb
+*.lock
+# 旧版程序
+app_old.py
+
+# 不上传办公文档
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+*.docx
+*.doc
+
+# 官方仓库中与本项目无关的内容
+Chinese-CLIP/examples/
+Chinese-CLIP/datasets/
+Chinese-CLIP/run_scripts/
+Chinese-CLIP/cn_clip/deploy/
+Chinese-CLIP/cn_clip/preprocess/
+Chinese-CLIP/cn_clip/training/
+Chinese-CLIP/Chinese-CLIP-on-MUGE-Retrieval.ipynb
+
+# MUGE实验展示用测试图片
+MUGE/experiments/qwen_test_images/
+MUGE/test_valid_*.jpg
+
+# 与最终MUGE项目无关的Caltech辅助程序
+extract_caltech_features.py
+prepare_caltech.py
+
+# Chinese-CLIP中不需要的评估代码
+Chinese-CLIP/cn_clip/eval/*
+!Chinese-CLIP/cn_clip/eval/__init__.py
+!Chinese-CLIP/cn_clip/eval/data.py
+
+# Chinese-CLIP官方仓库中与本项目无关的文档和辅助文件
+Chinese-CLIP/.github/
+Chinese-CLIP/assets/
+Chinese-CLIP/README_En.md
+Chinese-CLIP/Results.md
+Chinese-CLIP/deployment*
+Chinese-CLIP/distillation*
+Chinese-CLIP/flash_attention*
+Chinese-CLIP/zeroshot_dataset*
+Chinese-CLIP/dataset_transform.py
